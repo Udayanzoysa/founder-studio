@@ -2,7 +2,7 @@
   "name": "founders-photo-platform",
   "private": true,
   "packageManager": "pnpm@12.15.0",
-  "engines": { "node": ">=22" },
+  "engines": { "node": "22.x" },
   "scripts": {
     "dev:customer": "pnpm --filter customer-portal dev",
     "dev:admin": "pnpm --filter admin-portal dev",

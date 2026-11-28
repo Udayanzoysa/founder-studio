@@ -10,7 +10,7 @@ Two frontends share one API client and run against a separately hosted Django RE
 
 ## Local development
 
-Use Node.js 22 or later and pnpm `12.15.0`. Start Django and its worker in the backend repository first. Both development proxies default to the API on port `8001`.
+Use Node.js 22.x and pnpm `12.15.0`. Start Django and its worker in the backend repository first. Both development proxies default to the API on port `8001`.
 
 ```powershell
 pnpm install --frozen-lockfile
