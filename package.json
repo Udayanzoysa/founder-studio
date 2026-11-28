@@ -1,0 +1,12 @@
+{
+  "name": "founders-photo-platform",
+  "private": true,
+  "packageManager": "pnpm@12.15.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev:customer": "pnpm --filter customer-portal dev",
+    "dev:admin": "pnpm --filter admin-portal dev",
+    "build": "pnpm --filter customer-portal --filter admin-portal -r run build",
+    "typecheck": "pnpm --filter customer-portal --filter admin-portal -r run typecheck"
+  }
+}

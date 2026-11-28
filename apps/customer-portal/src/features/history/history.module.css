@@ -1,0 +1,54 @@
+.history { color: #0b1f1a; width: 100%; min-width: 0; display: grid; gap: 22px; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.heading p { margin: 0; color: #41645a; font-size: .8rem; font-weight: 650; }
+.heading h1 { margin: 7px 0; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.055em; line-height: 1.1; }
+.heading .subtitle { color: #5b6b67; font-size: .88rem; font-weight: 450; line-height: 1.55; }
+.primary, .secondary {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 39px; justify-content: center;
+  border: 1px solid transparent; border-radius: 9px; padding: 0 13px; color: #0b1f1a;
+  background: #03cea4; white-space: nowrap; text-decoration: none; font: inherit;
+  font-size: .78rem; font-weight: 700; cursor: pointer;
+}
+.primary:hover { background: #29dfb9; }
+.secondary { color: #27433a; border-color: #cfdcd6; background: #fff; }
+.secondary:hover { border-color: #8eb3a3; background: #eff8f3; }
+.secondary:disabled { color: #72877c; opacity: .65; cursor: not-allowed; }
+.controls { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.filter { display: flex; align-items: center; gap: 8px; color: #3e554d; font-size: .75rem; font-weight: 650; }
+.filter select { color: #18362b; border: 1px solid #d9e4df; background: #fff; border-radius: 8px; min-height: 36px; padding: 0 8px; font: inherit; }
+.views { display: flex; align-items: center; gap: 3px; border: 1px solid #d9e4df; background: #fff; border-radius: 8px; padding: 3px; }
+.views button { display: grid; place-items: center; width: 31px; height: 28px; color: #4b665b; background: transparent; border: 0; border-radius: 5px; cursor: pointer; }
+.views button[aria-pressed="true"] { color: #145c47; background: #def4ea; }
+.tableWrap, .empty, .card { background: #fff; border: 1px solid #dce8e1; border-radius: 12px; }
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; min-width: 580px; border-collapse: collapse; text-align: left; font-size: .8rem; }
+.table th { padding: 13px; background: #f2f8f4; color: #456258; font-size: .73rem; font-weight: 740; }
+.table td { padding: 11px 13px; border-top: 1px solid #e6efe9; }
+.photoCell { display: flex; align-items: center; gap: 10px; }
+.photoCell > div { min-width: 0; display: grid; gap: 3px; }
+.photoCell > div > span { color: #5b6b67; font-size: .74rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 26vw; }
+.thumbnail { width: 42px; height: 42px; border-radius: 7px; overflow: hidden; flex: none; background: #dceee4; }
+.thumbnail img, .cardImage img { width: 100%; height: 100%; object-fit: cover; }
+.rowActions { display: flex; gap: 10px; align-items: center; }
+.jobLink { color: #027a62; display: inline-flex; gap: 3px; align-items: center; font-weight: 700; white-space: nowrap; text-decoration: none; }
+.jobLink:hover { text-decoration: underline; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr)); gap: 14px; }
+.card { overflow: hidden; }
+.cardImage { display: block; aspect-ratio: 4/3; background: #d9ebe2; }
+.cardContent { padding: 12px; font-size: .78rem; }
+.cardContent h2 { font-size: .88rem; margin: 8px 0 4px; }
+.cardContent p { color: #586f64; margin: 0 0 9px; }
+.empty { min-height: 230px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 12px; padding: 18px; text-align: center; }
+.empty h2 { font-size: 1rem; margin: 0; }
+.emptyIcon { display: grid; place-items: center; width: 50px; height: 50px; border-radius: 13px; background: #def4ea; color: #26634e; }
+.loading { display: grid; gap: 8px; }
+.loading span { display: block; height: 57px; background: #e0ece4; border-radius: 10px; animation: pulse 1.25s infinite alternate; }
+.pagination { display: flex; align-items: center; justify-content: flex-end; gap: 9px; color: #546c60; font-size: .73rem; }
+.history button:focus-visible, .history a:focus-visible, .history select:focus-visible { outline: 2px solid #028f73; outline-offset: 3px; }
+@keyframes pulse { from { opacity: .6; } to { opacity: 1; } }
+@media (max-width: 520px) {
+  .heading { align-items: flex-start; }
+  .heading .subtitle { font-size: .8rem; }
+  .heading .primary { padding: 0 9px; }
+}
+@media (prefers-reduced-motion: reduce) { .loading span { animation: none; } }

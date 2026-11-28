@@ -1,0 +1,6 @@
+packages:
+  - "apps/customer-portal"
+  - "apps/admin-portal"
+  - "packages/*"
+allowBuilds:
+  esbuild: true

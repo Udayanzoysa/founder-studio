@@ -1,0 +1,176 @@
+.gallery {
+  min-height: 100dvh;
+  padding: clamp(25px, 4.3vw, 65px) clamp(17px, 4.2vw, 62px) 48px;
+  color: #eef8f2;
+  background: #12201c;
+}
+
+.content { max-width: 1320px; margin-inline: auto; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-block-end: clamp(24px, 4vw, 47px);
+}
+
+.header h1 {
+  font-size: clamp(2.45rem, 6vw, 4.55rem);
+  font-weight: 680;
+  line-height: .95;
+  letter-spacing: -.071em;
+}
+
+.headerActions { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+
+.balance {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 37px;
+  padding-inline: 10px;
+  border: 1px solid #436458;
+  border-radius: 999px;
+  background: #233b31;
+  color: #c9ede0;
+  font-size: .79rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.balance:hover { border-color: #81c6b2; }
+
+.newJob,
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 41px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  padding: 0 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.newJob { color: #0b1f1a; background: #03cea4; }
+.newJob:hover { background: #40e0b7; }
+.secondary { color: #e4f2ea; background: #233b31; border-color: #436458; }
+.secondary:hover:not(:disabled) { border-color: #81c6b2; background: #2b4a3e; }
+
+.sectionHeading {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding-block-end: 11px;
+}
+
+.sectionHeading h2 { font-size: 1.05rem; letter-spacing: -.02em; }
+.sectionHeading span { color: #afc7bc; font-size: .77rem; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+
+.card {
+  min-width: 0;
+  border: 1px solid #355247;
+  border-radius: 12px;
+  background: #1b3027;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.card:hover,
+.card:focus-within {
+  border-color: #7cc1aa;
+  background: #233c31;
+}
+
+.cardLink { display: block; height: 100%; border-radius: inherit; }
+
+.image {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: #2a4137;
+  border-radius: 11px 11px 0 0;
+}
+
+.image img { width: 100%; height: 100%; object-fit: cover; }
+.cardStatus { position: absolute; inset: 9px 9px auto auto; }
+
+.previewUnavailable {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 6px;
+  height: 100%;
+  color: #bfcec6;
+  font-size: .77rem;
+}
+
+.cardDetails { padding: 12px; }
+.cardDetails h3 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .92rem; }
+.cardDetails p { margin-top: 3px; color: #b6cdbf; font-size: .79rem; }
+
+.cardFooter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  margin-top: 12px;
+  border-top: 1px solid #3c544b;
+  padding-top: 10px;
+}
+
+.cardFooter time { color: #adc3b8; font-size: .72rem; }
+.jobAction { display: inline-flex; gap: 4px; align-items: center; color: #9be5cf; font-size: .79rem; font-weight: 700; }
+.cardLink:hover .jobAction { text-decoration: underline; text-underline-offset: 3px; }
+
+.state {
+  min-height: 240px;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 10px;
+  border: 1px dashed #49695b;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+.state svg { color: #85d2ba; }
+.state h2 { font-size: 1.19rem; }
+.state p { color: #afc7bc; }
+
+.skeleton {
+  display: block;
+  aspect-ratio: 1.17;
+  border-radius: 12px;
+  background: #2a4037;
+  animation: loading 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes loading { to { opacity: .47; } }
+
+.paging { margin-top: 18px; display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+.paging span { color: #b5ccc1; font-size: .77rem; }
+.refreshError { margin-top: 10px; color: #ffc4b3; }
+.refreshError button { background: none; color: inherit; border: 0; text-decoration: underline; }
+
+@media (max-width: 768px) {
+  .gallery { min-height: calc(100dvh - 51px); }
+  .balance { display: none; }
+}
+
+@media (max-width: 1080px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 590px) {
+  .grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton { animation: none; }
+}
