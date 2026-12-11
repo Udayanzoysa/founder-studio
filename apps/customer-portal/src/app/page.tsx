@@ -22,6 +22,7 @@ export default function HomePage() {
           <div className="landing-actions">
             <Link href="/register" className="button button-mint">Create account <ArrowRight size={18} aria-hidden="true" /></Link>
             <Link href="/login" className="button button-public-outline">Sign in</Link>
+            <Link href="/portrait-volume" className="button button-public-outline">Windows app</Link>
           </div>
         </div>
         <figure className="hero-figure">

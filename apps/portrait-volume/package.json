@@ -1,0 +1,9 @@
+{
+  "name": "founders-portrait-volume",
+  "productName": "Founders Studio Portrait Volume",
+  "version": "1.0.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": { "dev": "electron ." },
+  "devDependencies": { "electron": "45.7.0" }
+}

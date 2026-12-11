@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portrait Volume | Founders Studio</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="brand"><b aria-hidden="true">V</b> Founders Studio</div><span class="divider"></span>Portrait Volume
+    <button class="open" id="open">Open photo…</button></header>
+  <main>
+    <section class="stage" aria-label="Portrait preview"><canvas id="canvas" aria-label="Edited portrait"></canvas>
+      <div id="empty"><span class="frame" aria-hidden="true">◩</span><h1>Open a portrait</h1><p>JPEG, PNG or WebP · Up to 24 MP</p><button id="choose">Choose photo…</button></div>
+      <div class="zoom"><button id="minus" aria-label="Zoom out" disabled>−</button><button id="fit" disabled>Fit</button><button id="plus" aria-label="Zoom in" disabled>+</button></div>
+    </section>
+    <aside><div class="intro"><small>LIGHT &amp; FORM</small><h2>Portrait Volume</h2><p>Shape facial light and shadow.</p></div>
+      <div class="adjust"><div class="label"><label for="strength">Strength</label><output id="amount" for="strength">50%</output></div>
+      <input id="strength" type="range" min="0" max="100" value="50" disabled>
+      <button class="subtle" id="reset" disabled>Reset to 50%</button></div>
+      <div class="modes"><h3>Preview</h3><div role="group" aria-label="Preview mode"><button data-mode="original" disabled>Original</button><button data-mode="split" disabled>Split</button><button data-mode="result" aria-pressed="true" disabled>Result</button></div>
+      <label id="splitControls" hidden>Comparison position<input id="split" type="range" value="50" aria-label="Comparison position"></label></div>
+      <div class="export"><p id="info">Full-resolution PNG export</p><button id="save" disabled>Export copy…</button></div>
+    </aside>
+  </main>
+  <footer><span id="filename">No photo open</span><span id="status" role="status">On-device processing</span></footer>
+  <script src="editor.js"></script>
+</body></html>
